@@ -1,16 +1,19 @@
 import { Router } from 'express';
 import { 
-  getAllAgencies, createAgency, updateAgency, deleteAgency,
-  getPublicAgencies // ✅ Ajout de l'import
+  getAllAgencies, 
+  createAgency, 
+  updateAgency, 
+  deleteAgency,
+  getPublicAgencies 
 } from '../controllers/agency.controller';
 import { protect, authorize } from '../middlewares/auth.middleware';
 
 const router = Router();
 
-// ✅ Route PUBLIQUE (pas de middleware 'protect')
+// ✅ 1. ROUTE PUBLIQUE : ABSOLUMENT AUCUN MIDDLEWARE 'protect' ICI
 router.get('/public', getPublicAgencies);
 
-// Routes PROTÉGÉES (Admin)
+// ✅ 2. ROUTES PROTÉGÉES : Le middleware 'protect' est appliqué SEULEMENT ici
 router.get('/', protect, getAllAgencies);
 router.post('/', protect, authorize('SUPER_ADMIN', 'ADMIN'), createAgency);
 router.put('/:id', protect, authorize('SUPER_ADMIN', 'ADMIN'), updateAgency);
