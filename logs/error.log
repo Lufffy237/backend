@@ -13,3 +13,4 @@
 {"level":"error","message":"500 - Erreur interne du serveur - /api/job-offers/public?page=1&limit=6 - GET - ::1","timestamp":"2026-10-28 11:02:30"}
 {"level":"error","message":"500 - Erreur interne du serveur - /api/job-offers/public?page=1&limit=6 - GET - ::1","timestamp":"2026-10-28 11:02:31"}
 {"level":"error","message":"500 - Erreur interne du serveur - /api/job-offers/public?page=1&limit=6&type=EMPLOI - GET - ::1","timestamp":"2026-10-28 11:02:43"}
+{"level":"error","message":"401 - Non autorisé : Aucun token fourni - /api/job-offers - GET - ::1","timestamp":"2026-11-17 12:07:18"}

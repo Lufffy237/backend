@@ -194,3 +194,6 @@
 {"level":"info","message":"📍 Health check: /api/health","timestamp":"2026-11-12 11:20:56"}
 {"level":"info","message":"🔧 Environnement: development","timestamp":"2026-11-12 11:20:56"}
 {"level":"info","message":"🛡️ CORS: Restreint aux origines autorisées uniquement","timestamp":"2026-11-12 11:20:56"}
+{"level":"info","message":"🚀 Serveur backend démarré sur le port 5000","timestamp":"2026-11-17 12:07:18"}
+{"level":"info","message":"🌐 CORS: Ouvert à toutes les origines (*)","timestamp":"2026-11-17 12:07:18"}
+{"level":"error","message":"401 - Non autorisé : Aucun token fourni - /api/job-offers - GET - ::1","timestamp":"2026-11-17 12:07:18"}
